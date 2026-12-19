@@ -1,0 +1,4 @@
+PHYSICAL INSPECTION RECORD (SYNTHETIC)
+INSPECTION_ID: I-8
+LINKED_ORDER_LINE: L-41
+SCOPE: Chain-of-custody verification only. Does not adjudicate authenticity.

@@ -1,0 +1,22 @@
+# Python / FastAPI
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+AGENTS.md
+
+# Local environment & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
+npm-debug.log*

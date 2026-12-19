@@ -1,0 +1,7 @@
+TEST PURCHASE ORDER RECEIPT (SYNTHETIC)
+ORDER_LINE: L-41
+MARKET: US
+PRODUCT_ID: DEMO000001
+ITEM_TITLE: Arc pendant necklace
+FULFILLING_SELLER_ID: S-17
+NOTE: Independent purchase record. Seller display names are not authoritative here.
